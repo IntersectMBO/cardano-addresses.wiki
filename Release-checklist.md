@@ -2,7 +2,9 @@
 
 - [ ] Update [Changelog](https://github.com/input-output-hk/cardano-addresses/blob/master/ChangeLog.md) with all relevant information for upcoming release. 
 
-- [ ] Once changelog updates are merged, add new tag and push it, e.g.:
+- [ ] Bump to new version  **TBD**
+
+- [ ] Once changelog and version updates are merged, add new tag and push it, e.g.:
 
   ```sh
   $ git checkout master
