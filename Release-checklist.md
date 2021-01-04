@@ -2,9 +2,11 @@
 
 - [ ] Update [Changelog](https://github.com/input-output-hk/cardano-addresses/blob/master/ChangeLog.md) with all relevant information for upcoming release. 
 
-- [ ] Bump to new version  **TBD**
+- [ ] Bump version in:
+ - https://github.com/input-output-hk/cardano-addresses/blob/master/command-line/package.yaml
+ - https://github.com/input-output-hk/cardano-addresses/blob/master/core/package.yaml
 
-- [ ] Once changelog and version updates are merged, add new tag and push it, e.g.:
+- [ ] Once changelog and version updates are merged, add new tag (same as newly bumped version) and push it, e.g.:
 
   ```sh
   $ git checkout master
