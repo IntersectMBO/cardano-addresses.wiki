@@ -23,7 +23,17 @@
 
 
 - [ ] Smoke test Windows and Linux binaries on respective operating systems.
+  - make sure help is rendered correctly
+  - make sure version is correct
+  - few basic operations, e.g.:
 
+```
+cardano-address
+cardano-address version
+cardano-address recovery-phrase generate --size 15 > phrase.prv
+cardano-address key from-recovery-phrase Shelley < phrase.prv > root.xsk
+cardano-address key child 1852H/1815H/0H/0/0 < root.xsk | cardano-address key public --with-chain-code
+```
 ## Publication
 
 - [ ] Once everyone has signed off (i.e. Tech lead, QA & Release manager), publish the release draft.
