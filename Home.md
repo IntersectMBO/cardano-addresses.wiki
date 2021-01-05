@@ -1,1 +1,1 @@
-Welcome to the cardano-addresses wiki!
+ - [Release Checklist](https://github.com/input-output-hk/cardano-addresses/wiki/Release-checklist)
