@@ -11,7 +11,7 @@
   ```sh
   $ git checkout master
   $ git pull
-  $ git tag 3.1.1
+  $ git tag -s 3.1.1
   $ git push origin --tags
   ```
 
