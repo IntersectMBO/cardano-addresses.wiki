@@ -4,7 +4,9 @@
 
 - [ ] Bump version in:
  - https://github.com/input-output-hk/cardano-addresses/blob/master/command-line/package.yaml
+ - https://github.com/input-output-hk/cardano-addresses/blob/master/command-line/cardano-addresses-cli.cabal
  - https://github.com/input-output-hk/cardano-addresses/blob/master/core/package.yaml
+ - https://github.com/input-output-hk/cardano-addresses/blob/master/core/cardano-addresses.cabal
 
 - [ ] Once changelog and version updates are merged, add new tag (same as newly bumped version) and push it, e.g.:
 
