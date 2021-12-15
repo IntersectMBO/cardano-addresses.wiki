@@ -19,8 +19,8 @@
   ```sh
   $ git checkout master
   $ git pull
-  $ git tag -s 3.1.1
-  $ git push origin --tags
+  $ git tag --sign -m "3.1.1" 3.1.1
+  $ git push origin 3.1.1
   ```
 
 - [ ] Make sure all [CI workflows](https://github.com/input-output-hk/cardano-addresses/actions) pass for pushed tag.
