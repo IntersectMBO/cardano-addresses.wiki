@@ -25,6 +25,8 @@
 
 - [ ] Make sure all [CI workflows](https://github.com/input-output-hk/cardano-addresses/actions) pass for pushed tag.
 
+- [ ] Confirm that the [NPM Package](https://www.npmjs.com/package/cardano-addresses) and [TypeScript documentation](https://input-output-hk.github.io/cardano-addresses/typescript/) are up to date (they should have been published by CI for the tag). Note that unlike [cardano-launcher](https://github.com/input-output-hk/cardano-launcher), NPM upload is triggered by tag push rather than publishing the GitHub release.
+
 - [ ] Create release notes based on [Changelog](https://github.com/input-output-hk/cardano-addresses/blob/master/ChangeLog.md). Manually attach binaries to the release for:
  - [Windows](https://github.com/input-output-hk/cardano-addresses/actions?query=workflow%3A%22Continuous+Integration+%28Windows%29%22)
  - [Linux](https://github.com/input-output-hk/cardano-addresses/actions?query=workflow%3A%22Continuous+Integration+%28Linux%29%22)
