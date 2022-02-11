@@ -2,10 +2,11 @@
 
 - [ ] Update [Changelog](https://github.com/input-output-hk/cardano-addresses/blob/master/ChangeLog.md) with all relevant information for upcoming release. 
 
-- [ ] Bump version in `**/package.yaml`
+- [ ] Bump version in all packages.
   - [`command-line/package.yaml`](https://github.com/input-output-hk/cardano-addresses/blob/master/command-line/package.yaml)
   - [`core/package.yaml`](https://github.com/input-output-hk/cardano-addresses/blob/master/core/package.yaml)
   - [`jsbits/package.yaml`](https://github.com/input-output-hk/cardano-addresses/blob/master/jsbits/package.yaml)
+  - [`jsapi/cardano-addresses-jsapi.cabal`](https://github.com/input-output-hk/cardano-addresses/blob/master/jsapi/cardano-addresses-jsapi.cabal)
 
 - [ ] Regenerate `.cabal` files from `package.yaml` files.
   ```shell
