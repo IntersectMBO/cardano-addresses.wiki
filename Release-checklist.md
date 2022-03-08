@@ -12,6 +12,7 @@
   ```shell
   git ls-files '**/package.yaml' | xargs -n1 hpack --force --hash
   ```
+> :information_source: [`hpack`](https://hackage.haskell.org/package/hpack)
 
 - [ ] Bump version in `jsapi/package.json` and `jsapi/package-lock.json`.
 
