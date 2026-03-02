@@ -1,6 +1,6 @@
 ## Week 2 -8 Mar
 
-- Making haddock and test coverage working correctly: [PR-365](https://github.com/IntersectMBO/cardano-addresses/issues/365), [PR-366](https://github.com/IntersectMBO/cardano-addresses/issues/366), [PR-367](https://github.com/IntersectMBO/cardano-addresses/issues/367), [PR-368](https://github.com/IntersectMBO/cardano-addresses/issues/368) 
+- Making haddock and test coverage working correctly: [PR-365](https://github.com/IntersectMBO/cardano-addresses/issues/365), [PR-366](https://github.com/IntersectMBO/cardano-addresses/issues/366), [PR-367](https://github.com/IntersectMBO/cardano-addresses/issues/367), [PR-368](https://github.com/IntersectMBO/cardano-addresses/issues/368), [PR-369](https://github.com/IntersectMBO/cardano-addresses/issues/369), [PR-370](https://github.com/IntersectMBO/cardano-addresses/issues/370)
 
 ## Week 23 -30 Feb
 
