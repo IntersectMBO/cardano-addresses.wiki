@@ -1,7 +1,7 @@
 ## Week 16 -22 Mar
 
-- Making nix rely on devx: [PR-](https://github.com/IntersectMBO/cardano-addresses/issues/)
-- Add proper nix workflows and docs how to cross-compile
+- Making nix rely on devx: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
+- Add proper nix workflows and docs how to cross-compile: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
 
 ## Week 2 -8 Mar
 
