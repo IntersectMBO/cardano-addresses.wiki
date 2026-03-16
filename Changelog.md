@@ -1,3 +1,8 @@
+## Week 16 -22 Mar
+
+- Making nix rely on devx: [PR-](https://github.com/IntersectMBO/cardano-addresses/issues/)
+- Add proper nix workflows and docs how to cross-compile
+
 ## Week 2 -8 Mar
 
 - Making haddock and test coverage working correctly, stylistic restyling, adding links and sections: [PR-365](https://github.com/IntersectMBO/cardano-addresses/issues/365), [PR-366](https://github.com/IntersectMBO/cardano-addresses/issues/366), [PR-367](https://github.com/IntersectMBO/cardano-addresses/issues/367), [PR-368](https://github.com/IntersectMBO/cardano-addresses/issues/368), [PR-369](https://github.com/IntersectMBO/cardano-addresses/issues/369), [PR-370](https://github.com/IntersectMBO/cardano-addresses/issues/370), [PR-371](https://github.com/IntersectMBO/cardano-addresses/pull/371), [PR-372](https://github.com/IntersectMBO/cardano-addresses/pull/372), [PR-373](https://github.com/IntersectMBO/cardano-addresses/pull/373), [PR-374](https://github.com/IntersectMBO/cardano-addresses/pull/374), [PR-375](https://github.com/IntersectMBO/cardano-addresses/pull/375), [PR-376](https://github.com/IntersectMBO/cardano-addresses/pull/376), [PR-377](https://github.com/IntersectMBO/cardano-addresses/pull/377), [PR-378](https://github.com/IntersectMBO/cardano-addresses/pull/378), [PR-379](https://github.com/IntersectMBO/cardano-addresses/pull/379), [PR-380](https://github.com/IntersectMBO/cardano-addresses/pull/380)
