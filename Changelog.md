@@ -1,9 +1,14 @@
-## Week 16 -22 Mar
+## Week 30 Mar - 5 Apr
+
+- Simplifying CI nix workflow reusing devx: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
+- Final review with Moritz and manual checking: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
+
+## Week 16 - 22 Mar
 
 - Making nix rely on devx: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
 - Add proper nix workflows and docs how to cross-compile: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
 
-## Week 2 -8 Mar
+## Week 2 - 8 Mar
 
 - Making haddock and test coverage working correctly, stylistic restyling, adding links and sections: [PR-365](https://github.com/IntersectMBO/cardano-addresses/issues/365), [PR-366](https://github.com/IntersectMBO/cardano-addresses/issues/366), [PR-367](https://github.com/IntersectMBO/cardano-addresses/issues/367), [PR-368](https://github.com/IntersectMBO/cardano-addresses/issues/368), [PR-369](https://github.com/IntersectMBO/cardano-addresses/issues/369), [PR-370](https://github.com/IntersectMBO/cardano-addresses/issues/370), [PR-371](https://github.com/IntersectMBO/cardano-addresses/pull/371), [PR-372](https://github.com/IntersectMBO/cardano-addresses/pull/372), [PR-373](https://github.com/IntersectMBO/cardano-addresses/pull/373), [PR-374](https://github.com/IntersectMBO/cardano-addresses/pull/374), [PR-375](https://github.com/IntersectMBO/cardano-addresses/pull/375), [PR-376](https://github.com/IntersectMBO/cardano-addresses/pull/376), [PR-377](https://github.com/IntersectMBO/cardano-addresses/pull/377), [PR-378](https://github.com/IntersectMBO/cardano-addresses/pull/378), [PR-379](https://github.com/IntersectMBO/cardano-addresses/pull/379), [PR-380](https://github.com/IntersectMBO/cardano-addresses/pull/380)
 - Handle CI caches better [PR-381](https://github.com/IntersectMBO/cardano-addresses/pull/381)
@@ -11,7 +16,7 @@
 - More stylistic improvements to README badges, links and revising CODEOWNERS according to realities [PR-388](https://github.com/IntersectMBO/cardano-addresses/pull/388), [PR-389](https://github.com/IntersectMBO/cardano-addresses/pull/389), [PR-390](https://github.com/IntersectMBO/cardano-addresses/pull/390)
 
 
-## Week 23 -30 Feb
+## Week 23 - 30 Feb
 
 - Verify and fix Spanish dictionary bug [PR-317](https://github.com/IntersectMBO/cardano-addresses/issues/317) 
 - Fixed cross-compilation (from Linux to Windows) by replacing runtime `git` call in `System.Git.TH` with CPP macro (ie., `GITREV`) defaulting to "unknown" but allowing overriding via `-DGITREV` [PR-318](https://github.com/IntersectMBO/cardano-addresses/issues/330)
