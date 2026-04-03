@@ -2,6 +2,7 @@
 
 - Simplifying CI nix workflow reusing devx: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
 - Final review with Moritz and manual checking: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
+- Slimming down CI checks of hydra jobs as they are now redundant: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
 
 ## Week 16 - 22 Mar
 
