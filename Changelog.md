@@ -1,3 +1,7 @@
+## Week 6 Apr - 13 Apr
+
+- centralizing cryptographic primitives in one module (for more transparency and future webassembly handling): [PR-394](https://github.com/IntersectMBO/cardano-addresses/pull/394)
+
 ## Week 30 Mar - 5 Apr
 
 - Simplifying CI nix workflow reusing devx: [PR-333](https://github.com/IntersectMBO/cardano-addresses/issues/333)
