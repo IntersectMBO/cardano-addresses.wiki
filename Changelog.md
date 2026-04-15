@@ -1,3 +1,7 @@
+## Week 14 Apr - 20 Apr
+
+- adding WASM target along with the separate CI workflow: [PR-395](https://github.com/IntersectMBO/cardano-addresses/pull/395)
+
 ## Week 6 Apr - 13 Apr
 
 - centralizing cryptographic primitives in one module (for more transparency and future webassembly handling): [PR-394](https://github.com/IntersectMBO/cardano-addresses/pull/394)
