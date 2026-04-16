@@ -1,6 +1,8 @@
 ## Week 14 Apr - 20 Apr
 
 - adding WASM target along with the separate CI workflow: [PR-395](https://github.com/IntersectMBO/cardano-addresses/pull/395)
+- routine security patches 
+- integrating WebAssembly section and app to docs [PR-398](https://github.com/IntersectMBO/cardano-addresses/pull/398), [PR-399](https://github.com/IntersectMBO/cardano-addresses/pull/399)
 
 ## Week 6 Apr - 13 Apr
 
