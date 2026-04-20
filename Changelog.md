@@ -1,6 +1,7 @@
 ## Week 20 Apr - 26 Apr
 
 - WebAssembly app and workflow fixing [PR-400](https://github.com/IntersectMBO/cardano-addresses/pull/400)
+- docs workflow fixing [PR-401](https://github.com/IntersectMBO/cardano-addresses/pull/401)
 
 ## Week 14 Apr - 19 Apr
 
