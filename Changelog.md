@@ -1,3 +1,7 @@
+## Week 27 Apr - 3 May
+
+- resurrecting hydra CI plus required nix fixing [PR-407](https://github.com/IntersectMBO/cardano-addresses/pull/407)
+
 ## Week 20 Apr - 26 Apr
 
 - WebAssembly app and workflow fixing [PR-400](https://github.com/IntersectMBO/cardano-addresses/pull/400)
