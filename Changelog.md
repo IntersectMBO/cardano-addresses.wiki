@@ -1,7 +1,8 @@
 ## Week 27 Apr - 3 May
 
 - resurrecting hydra CI plus required nix fixing [PR-407](https://github.com/IntersectMBO/cardano-addresses/pull/407)
-- CI improvements plus fixing [PR-409](https://github.com/IntersectMBO/cardano-addresses/pull/409), [PR-410](https://github.com/IntersectMBO/cardano-addresses/pull/410), [PR-411](https://github.com/IntersectMBO/cardano-addresses/pull/411), [PR-412](https://github.com/IntersectMBO/cardano-addresses/pull/412)
+- CI improvements plus fixing [PR-409](https://github.com/IntersectMBO/cardano-addresses/pull/409), [PR-410](https://github.com/IntersectMBO/cardano-addresses/pull/410), [PR-411](https://github.com/IntersectMBO/cardano-addresses/pull/411), [PR-412](https://github.com/IntersectMBO/cardano-addresses/pull/412), [PR-413](https://github.com/IntersectMBO/cardano-addresses/pull/413)
+
 
 ## Week 20 Apr - 26 Apr
 
