@@ -1,3 +1,7 @@
+## Week 4 May - 10 May
+
+- adding support for ghc 9.14 [PR-415](https://github.com/IntersectMBO/cardano-addresses/pull/415)
+
 ## Week 27 Apr - 3 May
 
 - resurrecting hydra CI plus required nix fixing [PR-407](https://github.com/IntersectMBO/cardano-addresses/pull/407)
