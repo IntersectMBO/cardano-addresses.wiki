@@ -9,7 +9,11 @@ cardano-addresses.cabal
 
 - Make sure Changelog.md is adjusted according to the changes merged since the last release and the next version section is added
 
-- When the PR is ready to be merged before doing that add a new tag:
+- When the PR is green merge it
+
+## Releasing
+
+- Creating and pushing a new tag
 
 ```sh
 $ git checkout master
@@ -18,8 +22,7 @@ $ git tag NEW_RELEASE_TAG
 $ git push origin NEW_RELEASE_TAG 
 ```
 
-## Releasing
-
-- After the new release PR is merged draft PR is expected to appear. 
-- Once everyone has signed off, publish the release draft.
+Pushing git tag (e.g., git push origin 4.0.4) will trigger the release workflow, and the release job will create a draft GitHub release for that exact tag with the correct Changelog section and artifact names.
+ 
+- Once everyone required have signed off, publish the release draft as release.
 
