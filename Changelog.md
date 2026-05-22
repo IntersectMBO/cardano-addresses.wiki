@@ -1,7 +1,7 @@
 ## Week 18 May - 24 May
 
-- making a new release 4.0.3 [PR-419](https://github.com/IntersectMBO/cardano-addresses/pull/419)
-- updating release preparation notes in Wiki
+- making a new release 4.0.3 [PR-419](https://github.com/IntersectMBO/cardano-addresses/pull/419), [PR-420](https://github.com/IntersectMBO/cardano-addresses/pull/420)
+- updating release preparation notes in [Wiki](https://github.com/IntersectMBO/cardano-addresses/issues/362)
 
 ## Week 4 May - 10 May
 
