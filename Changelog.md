@@ -1,3 +1,8 @@
+## Week 18 May - 24 May
+
+- making a new release 4.0.3 [PR-419](https://github.com/IntersectMBO/cardano-addresses/pull/419)
+- updating release preparation notes in Wiki
+
 ## Week 4 May - 10 May
 
 - adding support for ghc 9.14 [PR-415](https://github.com/IntersectMBO/cardano-addresses/pull/415)
