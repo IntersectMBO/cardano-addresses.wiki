@@ -3,7 +3,7 @@
 - making a new release 4.0.3 [PR-419](https://github.com/IntersectMBO/cardano-addresses/pull/419), [PR-420](https://github.com/IntersectMBO/cardano-addresses/pull/420)
 - updating release preparation notes in [Wiki](https://github.com/IntersectMBO/cardano-addresses/issues/362)
 - small fixes to WASM CI life cycle [PR-421](https://github.com/IntersectMBO/cardano-addresses/pull/421)
-- updating release workflow in CI [PR-422](https://github.com/IntersectMBO/cardano-addresses/pull/422)
+- updating release workflow in CI [PR-422](https://github.com/IntersectMBO/cardano-addresses/pull/422), [PR-424](https://github.com/IntersectMBO/cardano-addresses/pull/424)
 
 ## Week 4 May - 10 May
 
