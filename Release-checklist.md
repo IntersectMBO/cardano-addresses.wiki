@@ -1,9 +1,8 @@
 ## Create the release PR
 
-- Create a new PR with bumping changes in the following files:
+- Create a new PR with bumping changes in the following file:
 
 ``` 
-‎.github/workflows/haskell.yml
 cardano-addresses.cabal
 ```
 
