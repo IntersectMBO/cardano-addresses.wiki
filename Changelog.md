@@ -1,3 +1,8 @@
+## Week 25 May - 31 May
+
+- relax N in `RequiredSomeOf` in Script to accommodate the possible number of participants above 255. Add data constructor `BigNInRequiredSomeOf` to `ErrRecommendedValidateScript` [PR-426](https://github.com/IntersectMBO/cardano-addresses/pull/426)
+- relax the number of `Cosigner` to accommodate the possible number of participants above 255. Add `BigCosignerNumber` constructor to `ErrValidateScriptTemplate` [PR-426](https://github.com/IntersectMBO/cardano-addresses/pull/426)
+
 ## Week 18 May - 24 May
 
 - making a new release 4.0.3 [PR-419](https://github.com/IntersectMBO/cardano-addresses/pull/419), [PR-420](https://github.com/IntersectMBO/cardano-addresses/pull/420)
