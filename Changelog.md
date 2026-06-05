@@ -1,7 +1,8 @@
 ## Week 1 June - 8 June
 
 -  full Word domain is no longer allowed for RequireSomeOf coefficient and Cosigner number — the upper bound is now maxBound @Int everywhere [PR-428](https://github.com/IntersectMBO/cardano-addresses/pull/428)
-- - Release `4.0.5` [PR-429](https://github.com/IntersectMBO/cardano-addresses/pull/429) 
+- Release `4.0.5` [PR-429](https://github.com/IntersectMBO/cardano-addresses/pull/429) 
+- simplifying releasing even more (and documenting it) - now we can do it in less than hour
 
 ## Week 25 May - 31 May
 
