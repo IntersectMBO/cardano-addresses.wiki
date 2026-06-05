@@ -12,7 +12,7 @@ cardano-addresses.cabal
 
 ## Releasing
 
-- Prerequisite (Release bump PR is merged to master)
+- <ins>Prerequisite</ins> (Release bump PR is merged to master)
 
 - Creating and pushing a new tag
 
