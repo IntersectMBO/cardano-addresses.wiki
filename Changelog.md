@@ -1,3 +1,8 @@
+## Week 1 June - 8 June
+
+-  full Word domain is no longer allowed for RequireSomeOf coefficient and Cosigner number — the upper bound is now maxBound @Int everywhere [PR-428](https://github.com/IntersectMBO/cardano-addresses/pull/428)
+- - Release `4.0.5` [PR-429](https://github.com/IntersectMBO/cardano-addresses/pull/429) 
+
 ## Week 25 May - 31 May
 
 - relax N in `RequiredSomeOf` in Script to accommodate the possible number of participants above 255. Add data constructor `BigNInRequiredSomeOf` to `ErrRecommendedValidateScript` [PR-426](https://github.com/IntersectMBO/cardano-addresses/pull/426)
