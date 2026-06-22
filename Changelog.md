@@ -1,3 +1,9 @@
+## Week 22 June - 27 June 
+
+- many JS security fixes merged
+- handle timelock script boundaries in codebase [PR-435](https://github.com/IntersectMBO/cardano-addresses/pull/435)
+- Release `4.0.6` [PR-436](https://github.com/IntersectMBO/cardano-addresses/pull/436)
+
 ## Week 1 June - 8 June
 
 -  full Word domain is no longer allowed for RequireSomeOf coefficient and Cosigner number — the upper bound is now maxBound @Int everywhere [PR-428](https://github.com/IntersectMBO/cardano-addresses/pull/428)
