@@ -1,3 +1,7 @@
+## Week 6 July - 12 July 
+
+- Handle cbor trailling bytes/leftovers/crc32 stricker [PR-437](https://github.com/IntersectMBO/cardano-addresses/pull/437)
+
 ## Week 22 June - 27 June 
 
 - many JS security fixes merged
