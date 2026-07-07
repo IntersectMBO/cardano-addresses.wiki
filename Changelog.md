@@ -1,6 +1,9 @@
 ## Week 6 July - 12 July 
 
 - Handle cbor trailling bytes/leftovers/crc32 stricker [PR-437](https://github.com/IntersectMBO/cardano-addresses/pull/437)
+- Do not allow negative derivation path for indices [PR-438](https://github.com/IntersectMBO/cardano-addresses/pull/438)
+- Solve [Issue-287](https://github.com/IntersectMBO/cardano-addresses/issues/287) via [PR-439](https://github.com/IntersectMBO/cardano-addresses/pull/439)
+- Release `4.0.7` [PR-440](https://github.com/IntersectMBO/cardano-addresses/pull/440)
 
 ## Week 22 June - 27 June 
 
