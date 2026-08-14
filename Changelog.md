@@ -2,7 +2,7 @@
 
 - Add C header files to extra-source-files [PR-453](https://github.com/IntersectMBO/cardano-addresses/pull/453)
 - Reject shared-wallet script templates whose cosigners object contains two entries that resolve to the same cosigner slot, instead of letting Map.fromList silently discard one participant's extended public key [PR-454](https://github.com/IntersectMBO/cardano-addresses/pull/454)
-- Add docs showing how via ZKP Cardano key could be proved  [PR-455](https://github.com/IntersectMBO/cardano-addresses/pull/455)
+- Add docs showing how via ZKP Cardano key could be proved  [PR-455](https://github.com/IntersectMBO/cardano-addresses/pull/455), [PR-457](https://github.com/IntersectMBO/cardano-addresses/pull/457)
 - Release `4.0.8` [PR-456](https://github.com/IntersectMBO/cardano-addresses/pull/456)
 
 
