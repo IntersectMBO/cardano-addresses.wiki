@@ -1,3 +1,7 @@
+## Week 24 August  - 30 August 
+
+- Make script parsers more controlled at huge numbers and boundaries [PR-458](https://github.com/IntersectMBO/cardano-addresses/pull/458)
+
 ## Week 10 August  - 17 August 
 
 - Add C header files to extra-source-files [PR-453](https://github.com/IntersectMBO/cardano-addresses/pull/453)
