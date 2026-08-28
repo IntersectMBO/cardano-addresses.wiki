@@ -1,6 +1,9 @@
 ## Week 24 August  - 30 August 
 
 - Make script parsers more controlled at huge numbers and boundaries [PR-458](https://github.com/IntersectMBO/cardano-addresses/pull/458)
+- Bolstering RequireSomeOf [PR-459](https://github.com/IntersectMBO/cardano-addresses/pull/459)
+- Bolstering bech32 decode handling [PR-460](https://github.com/IntersectMBO/cardano-addresses/pull/460)
+
 
 ## Week 10 August  - 17 August 
 
