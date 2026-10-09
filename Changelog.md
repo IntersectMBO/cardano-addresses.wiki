@@ -1,3 +1,10 @@
+## Week 3 October  - 10 October
+
+- tons of dependency updates and security patches
+- polishing CI [PR-478](https://github.com/IntersectMBO/cardano-addresses/pull/478) [PR-481](https://github.com/IntersectMBO/cardano-addresses/pull/481)
+- making `--help` function more coherent, up to date and user/agent friendly [PR-484](https://github.com/IntersectMBO/cardano-addresses/pull/484)
+- making byron parser more accurate [PR-485](https://github.com/IntersectMBO/cardano-addresses/pull/485)
+
 ## Week 24 August  - 30 August 
 
 - Make script parsers more controlled at huge numbers and boundaries [PR-458](https://github.com/IntersectMBO/cardano-addresses/pull/458)
