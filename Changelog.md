@@ -1,7 +1,8 @@
 ## Week 11 October  - 17 October
 
 - tons of dependency updates and security patches
-- exposing main features better in front page and readme [PR-486](https://github.com/IntersectMBO/cardano-addresses/pull/486) 
+- exposing main features better in front page and readme [PR-486](https://github.com/IntersectMBO/cardano-addresses/pull/486)
+- Improve `inspect` cmd  [PR-487](https://github.com/IntersectMBO/cardano-addresses/pull/487)
 
 ## Week 3 October  - 10 October
 
