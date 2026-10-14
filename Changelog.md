@@ -1,9 +1,10 @@
 ## Week 11 October  - 17 October
 
-- tons of dependency updates and security patches
+- tons of dependency updates and security patches that remove vulnerabilities 
   1.  tinypool manual fix [PR-489](https://github.com/IntersectMBO/cardano-addresses/pull/489)
-  2.  override http-cache-semantics to 4.3.0 [PR-490](https://github.com/IntersectMBO/cardano-addresses/pull/490)
-  3.  brace fix [PR-491](https://github.com/IntersectMBO/cardano-addresses/pull/491) 
+  2.  override http-cache-semantics to 4.3.0 manual fix [PR-490](https://github.com/IntersectMBO/cardano-addresses/pull/490)
+  3.  brace manual fix [PR-491](https://github.com/IntersectMBO/cardano-addresses/pull/491) 
+  3.  serialize js manual fix [PR-492](https://github.com/IntersectMBO/cardano-addresses/pull/492)
 - exposing main features better in front page and readme [PR-486](https://github.com/IntersectMBO/cardano-addresses/pull/486)
 - Improve `inspect` cmd  [PR-487](https://github.com/IntersectMBO/cardano-addresses/pull/487)
 - Enhance cmd input flexibility  [PR-488](https://github.com/IntersectMBO/cardano-addresses/pull/488)
