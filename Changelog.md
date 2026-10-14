@@ -1,6 +1,7 @@
 ## Week 11 October  - 17 October
 
 - tons of dependency updates and security patches
+  -- tinepool manual fix [PR-489](https://github.com/IntersectMBO/cardano-addresses/pull/489)
 - exposing main features better in front page and readme [PR-486](https://github.com/IntersectMBO/cardano-addresses/pull/486)
 - Improve `inspect` cmd  [PR-487](https://github.com/IntersectMBO/cardano-addresses/pull/487)
 - Enhance cmd input flexibility  [PR-488](https://github.com/IntersectMBO/cardano-addresses/pull/488)
