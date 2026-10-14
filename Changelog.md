@@ -6,6 +6,7 @@
   3.  brace manual fix [PR-491](https://github.com/IntersectMBO/cardano-addresses/pull/491) 
   4.  serialize js manual fix [PR-492](https://github.com/IntersectMBO/cardano-addresses/pull/492)
   5.  minimatch manual fix [PR-493](https://github.com/IntersectMBO/cardano-addresses/pull/493)
+  6.  minimatch manual fix [PR-494](https://github.com/IntersectMBO/cardano-addresses/pull/494)
 - exposing main features better in front page and readme [PR-486](https://github.com/IntersectMBO/cardano-addresses/pull/486)
 - Improve `inspect` cmd  [PR-487](https://github.com/IntersectMBO/cardano-addresses/pull/487)
 - Enhance cmd input flexibility  [PR-488](https://github.com/IntersectMBO/cardano-addresses/pull/488)
