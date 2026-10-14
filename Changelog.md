@@ -2,7 +2,8 @@
 
 - tons of dependency updates and security patches
   1.  tinypool manual fix [PR-489](https://github.com/IntersectMBO/cardano-addresses/pull/489)
-  2. override http-cache-semantics to 4.3.0 [PR-490](https://github.com/IntersectMBO/cardano-addresses/pull/490)
+  2.  override http-cache-semantics to 4.3.0 [PR-490](https://github.com/IntersectMBO/cardano-addresses/pull/490)
+  3.  brace fix [PR-491](https://github.com/IntersectMBO/cardano-addresses/pull/491) 
 - exposing main features better in front page and readme [PR-486](https://github.com/IntersectMBO/cardano-addresses/pull/486)
 - Improve `inspect` cmd  [PR-487](https://github.com/IntersectMBO/cardano-addresses/pull/487)
 - Enhance cmd input flexibility  [PR-488](https://github.com/IntersectMBO/cardano-addresses/pull/488)
