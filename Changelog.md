@@ -5,7 +5,7 @@
   2.  override http-cache-semantics to 4.3.0 manual fix [PR-490](https://github.com/IntersectMBO/cardano-addresses/pull/490)
   3.  brace manual fix [PR-491](https://github.com/IntersectMBO/cardano-addresses/pull/491) 
   4.  serialize js manual fix [PR-492](https://github.com/IntersectMBO/cardano-addresses/pull/492)
-  5.  minimatc manual fix [PR-493](https://github.com/IntersectMBO/cardano-addresses/pull/493)
+  5.  minimatch manual fix [PR-493](https://github.com/IntersectMBO/cardano-addresses/pull/493)
 - exposing main features better in front page and readme [PR-486](https://github.com/IntersectMBO/cardano-addresses/pull/486)
 - Improve `inspect` cmd  [PR-487](https://github.com/IntersectMBO/cardano-addresses/pull/487)
 - Enhance cmd input flexibility  [PR-488](https://github.com/IntersectMBO/cardano-addresses/pull/488)
