@@ -1,3 +1,11 @@
+## Week 18 October  - 25 October
+
+- CI improvements [PR-500](https://github.com/IntersectMBO/cardano-addresses/pull/500), [PR-501](https://github.com/IntersectMBO/cardano-addresses/pull/501)
+- creating/finetuning new/old issues to be part of the next release:
+  1. https://github.com/IntersectMBO/cardano-addresses/issues/283
+  2. https://github.com/IntersectMBO/cardano-addresses/issues/502
+- reviewing and adjusting security patches
+
 ## Week 11 October  - 17 October
 
 - tons of dependency updates and security patches that remove vulnerabilities 
