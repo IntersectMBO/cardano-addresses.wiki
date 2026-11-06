@@ -1,6 +1,6 @@
 ## Week 2 November - 8 November
 
-- bolser nextIndex [PR-510](https://github.com/IntersectMBO/cardano-addresses/pull/510)
+- bolster nextIndex [PR-510](https://github.com/IntersectMBO/cardano-addresses/pull/510)
 ## Week 18 October  - 25 October
 
 - CI improvements [PR-500](https://github.com/IntersectMBO/cardano-addresses/pull/500), [PR-501](https://github.com/IntersectMBO/cardano-addresses/pull/501)
