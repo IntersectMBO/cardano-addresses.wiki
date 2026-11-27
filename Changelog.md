@@ -1,6 +1,27 @@
+## Weeks 17 November - 30 November
+
+- revisit impl of payToHash [PR-520](https://github.com/IntersectMBO/cardano-addresses/pull/520)
+- add separator check [PR-521](https://github.com/IntersectMBO/cardano-addresses/pull/521)
+- cli fix [PR-523](https://github.com/IntersectMBO/cardano-addresses/pull/523)
+- CI improvements [PR-524](https://github.com/IntersectMBO/cardano-addresses/pull/524)
+- bump to 4.2.0 [PR-525](https://github.com/IntersectMBO/cardano-addresses/pull/525)
+
+## Week 9 November - 16 November
+
+- bolster requireSomeOf [PR-511](https://github.com/IntersectMBO/cardano-addresses/pull/511)
+- add pure pool gap api [PR-512](https://github.com/IntersectMBO/cardano-addresses/pull/512)
+- CI improvements [PR-513](https://github.com/IntersectMBO/cardano-addresses/pull/513)
+- improve timelock validation [PR-514](https://github.com/IntersectMBO/cardano-addresses/pull/514)
+- improve fromJSON bounds validation [PR-515](https://github.com/IntersectMBO/cardano-addresses/pull/515)
+- hone bech32 usage [PR-516](https://github.com/IntersectMBO/cardano-addresses/pull/516)
+- make script comparison more comprehnesive [PR-517](https://github.com/IntersectMBO/cardano-addresses/pull/517)
+- network tag wrapping [PR-518](https://github.com/IntersectMBO/cardano-addresses/pull/518)
+- add pool gap CLI [PR-519](https://github.com/IntersectMBO/cardano-addresses/pull/519)
+
 ## Week 2 November - 8 November
 
 - bolster nextIndex [PR-510](https://github.com/IntersectMBO/cardano-addresses/pull/510)
+
 ## Week 18 October  - 25 October
 
 - CI improvements [PR-500](https://github.com/IntersectMBO/cardano-addresses/pull/500), [PR-501](https://github.com/IntersectMBO/cardano-addresses/pull/501)
