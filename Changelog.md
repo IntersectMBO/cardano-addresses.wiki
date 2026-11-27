@@ -1,4 +1,4 @@
-## Weeks 17 November - 30 November
+## Weeks 17 November - 29 November
 
 - revisit impl of payToHash [PR-520](https://github.com/IntersectMBO/cardano-addresses/pull/520)
 - add separator check [PR-521](https://github.com/IntersectMBO/cardano-addresses/pull/521)
