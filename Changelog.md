@@ -1,11 +1,12 @@
 ## Weeks 30 November - 20 December
 
-- bumping github actions and node [PR-526-PR-529], [532], [534], [537]
+- bumping github actions and node [PR-526-PR-529], [532], [534], [537-538]
 - required validation strengthening [PR-530](https://github.com/IntersectMBO/cardano-addresses/pull/530)
 - `requiredAll` validation strengthening [PR-531](https://github.com/IntersectMBO/cardano-addresses/pull/531)
 - improving `serializedScript` [PR-533](https://github.com/IntersectMBO/cardano-addresses/pull/533)
 - improving `addrType` [PR-535](https://github.com/IntersectMBO/cardano-addresses/pull/535)
 - making `WASM CI` green [PR-536](https://github.com/IntersectMBO/cardano-addresses/pull/536)
+- timelock edge cases [PR-539](https://github.com/IntersectMBO/cardano-addresses/pull/539)
 
 ## Weeks 17 November - 29 November
 
